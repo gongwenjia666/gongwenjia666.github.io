@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工具站 · gongwenjia666</title>
+<meta name="description" content="浏览器端特效与美术工具集合，全部本地运行。">
+<style>
+  :root{color-scheme:dark;--bg:#0d0f14;--card:#161a22;--line:#262c38;--text:#e7ecf4;--dim:#93a0b5;--accent:#5aa9ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1b2436,#0d0f14 60%);color:var(--text);
+       font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+       min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px 20px}
+  main{width:100%;max-width:960px}
+  h1{font-size:28px;margin:0 0 6px}
+  .sub{color:var(--dim);margin:0 0 32px;font-size:14px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  a.card{display:block;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--card);
+         text-decoration:none;color:inherit;transition:.18s}
+  a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .tag{display:inline-block;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-bottom:10px}
+  .card h2{font-size:18px;margin:0 0 6px}
+  .card p{margin:0;color:var(--dim);font-size:14px}
+  footer{margin-top:32px;color:var(--dim);font-size:13px;line-height:1.8}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>工具站</h1>
+  <p class="sub">浏览器端特效 / 美术工具集合 · 全部在本地运行，结果可下载</p>
+  <div class="grid">
+    <a class="card" href="./tsubunova/">
+      <span class="tag">3D VFX</span>
+      <h2>TsubuNova 特效编辑器</h2>
+      <p>在浏览器里用粒子、烟雾和着色器搭建 3D 特效，可导出到 Unreal、Unity、Godot 或 PNG 序列帧。中文 / English。</p>
+    </a>
+    <a class="card" href="./Game-Art-Tools/">
+      <span class="tag">Game Art Tools</span>
+      <h2>Game-Art-Tools 游戏美术工具集</h2>
+      <p>刀光拉直、法阵提取、精灵图生成、遮罩、特效网格、Spine JSON 降级、程序化树木与特效生成。</p>
+    </a>
+  </div>
+  <footer>
+    TsubuNova 来自 <a href="https://github.com/HarukiExplorer/TsubuNova">HarukiExplorer/TsubuNova</a>（MIT），已裁剪为中文 / English 两种语言，默认中文。<br>
+    源码与改动说明见 <a href="https://github.com/gongwenjia666/gongwenjia666.github.io">gongwenjia666/gongwenjia666.github.io</a>。
+  </footer>
+</main>
+</body>
+</html>
